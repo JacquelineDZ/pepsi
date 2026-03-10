@@ -1,0 +1,150 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /*tipografia*/
+}
+main{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: #0062b3;
+}
+header{
+    display: flex;
+    /*flex-direction:row;*/
+    justify-content: space-between;
+    padding: 20px 100px;
+    align-items: center;
+}
+header img{
+    max-width: 50px;
+}
+header nav ul{
+    display: flex;
+}
+header nav ul li{
+    list-style: none;
+}
+header nav ul li a{
+    color: white;
+    font-weight: 800;
+    margin-left: 20px;
+    text-decoration: none;
+}
+article{
+    display: flex;
+    width: 80%;
+    flex-direction: row;
+    justify-content: space-between;
+    justify-items: center;
+    align-self: center;
+    flex-wrap: wrap;/*diseno adaptativo*/
+}
+article #textBox{
+    max-width: 600px;
+}
+article #textBox h2{
+    color: white;
+    font-size: 4em;
+    line-height: 1.5em;
+    text-transform: uppercase;
+
+}
+article #textBox h2 span{
+    font-size: 2em;
+}
+article #textBox{
+    color: white;
+}
+article #textBox a{
+    text-decoration: none;
+    color: black;
+    background-color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 14px;
+    margin: 15px 0;
+    text-transform: uppercase;
+    display: inline-block;
+}
+#iconos {
+    display: flex;
+    justify-content: center;
+
+}
+#iconos li{
+    list-style: none;
+    margin: 15px;
+    cursor: pointer;
+    transition: 0.9s;
+}
+#iconos li img{
+    max-width: 40px;
+
+}
+#iconos li:hover{
+    transform: translateY(-15px);
+}
+#rrss{
+    position: absolute;
+    right: 30px;
+    top: 200px;
+}
+#rrss li{
+    list-style: none;
+    filter: invert(1);
+    margin: 10px;
+}
+#rrss ul li a img{
+    width: 30 px;
+    
+}
+
+
+/*responsivo*/
+@media(max-width:1200px){
+    header nav ul li a{
+    color: rgb(142, 36, 36);
+    
+}
+
+}
+
+@media(max-width:600px){
+article #textBox h2{
+    color: green;
+     font-size: 2em;
+    
+}
+ article #imgBox{
+        display: none;
+     }
+
+}
+
+
+@media(max-width:550px){
+header nav{
+    display: none;
+}
+.toggleMenu{
+    background-image: url('../images/menu.png');
+    background-position: center;
+    background-size: 30px;
+     width: 40px;
+     height: 40px;
+     cursor: pointer;
+     background-repeat: no-repeat;
+
+}
+}
+
+@media(max-width:500px){
+    #iconos li:hover{
+    transform: translateZ(-20px);
+
+}
+}
